@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:51:05+01:00",
+  "updated_at": "2026-12-01T02:33:08+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -77,18 +77,18 @@
     "codigos_descuento": []
   },
   "meta": {
-    "gasto_total_ytd": 645.13,
+    "gasto_total_ytd": 645.21,
     "purchases_total_ytd": 2,
-    "cpa": 322.57,
+    "cpa": 322.6,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
         "account_id": "act_26824778487134439",
-        "gasto": 645.13,
+        "gasto": 645.21,
         "impressions": 58407,
         "clicks": 1756,
         "purchases": 2,
-        "cpa": 645.13,
+        "cpa": 645.21,
         "reach": 34999,
         "frequency": 1.668819,
         "ctr": 3.006489,
@@ -109,7 +109,7 @@
       "from": "COP",
       "to": "EUR",
       "method": "daily_historical_rates",
-      "avg_rate": 0.00025208,
+      "avg_rate": 0.00025211,
       "source": "fawazahmed0/exchange-api"
     }
   },
@@ -958,12 +958,7 @@
     "mes": {
       "alcance": [],
       "ventas": [
-        "🌟 3 prendas vendidas este mes — 3 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 139 € este mes — cada euro sostiene la causa.",
-        "🛍️ 1 pedidos este mes — 1 decisiones de unirse.",
-        "🎫 Ticket 139 € — la comunidad apuesta fuerte por la marca.",
-        "👑 La prenda más querida este mes: «Camiseta Con uno basta» con 2 unidades. Esa frase está conectando.",
-        "🎟️ 5,4% en descuentos — equilibrio sano entre captación y margen."
+        "👑 La prenda más querida este mes: «Camiseta Con uno basta» con 2 unidades. Esa frase está conectando."
       ],
       "eficiencia": [],
       "seo": [
@@ -972,12 +967,7 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "🌟 3 prendas vendidas este mes — 3 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 139 € este mes — cada euro sostiene la causa.",
-        "🛍️ 1 pedidos este mes — 1 decisiones de unirse.",
-        "🎫 Ticket 139 € — la comunidad apuesta fuerte por la marca.",
         "👑 La prenda más querida este mes: «Camiseta Con uno basta» con 2 unidades. Esa frase está conectando.",
-        "🎟️ 5,4% en descuentos — equilibrio sano entre captación y margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
