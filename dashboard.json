@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:15:45+01:00",
+  "updated_at": "2026-12-02T01:43:04+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -77,18 +77,18 @@
     "codigos_descuento": []
   },
   "meta": {
-    "gasto_total_ytd": 645.21,
+    "gasto_total_ytd": 645.28,
     "purchases_total_ytd": 2,
-    "cpa": 322.6,
+    "cpa": 322.64,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
         "account_id": "act_26824778487134439",
-        "gasto": 645.21,
+        "gasto": 645.28,
         "impressions": 58407,
         "clicks": 1756,
         "purchases": 2,
-        "cpa": 645.21,
+        "cpa": 645.28,
         "reach": 34999,
         "frequency": 1.668819,
         "ctr": 3.006489,
@@ -103,13 +103,13 @@
       "ctr": 3.006488948242505,
       "cpm": 11.05,
       "frequency": 1.6688191091174034,
-      "cpc": 0.3674
+      "cpc": 0.3675
     },
     "currency_conversion": {
       "from": "COP",
       "to": "EUR",
       "method": "daily_historical_rates",
-      "avg_rate": 0.00025211,
+      "avg_rate": 0.00025214,
       "source": "fawazahmed0/exchange-api"
     }
   },
