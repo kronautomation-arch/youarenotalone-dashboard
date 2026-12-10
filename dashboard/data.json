@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:43:35+01:00",
+  "updated_at": "2026-12-10T22:37:56+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -11,15 +11,15 @@
   "config": {
     "marca": "Youarenotalone",
     "pais": "España",
-    "ticket_promedio": 77.66,
+    "ticket_promedio": 56.8,
     "fuente_primaria": "shopify"
   },
   "shopify": {
-    "ventas_brutas_ytd": 252.99,
-    "ventas_netas_ytd": 232.99,
-    "descuentos_ytd": 23.99,
-    "unidades_ytd": 7,
-    "ordenes_ytd": 3,
+    "ventas_brutas_ytd": 300.99,
+    "ventas_netas_ytd": 283.98,
+    "descuentos_ytd": 31.99,
+    "unidades_ytd": 11,
+    "ordenes_ytd": 5,
     "canceladas": {
       "ordenes": 0,
       "monto": 0.0
@@ -36,8 +36,8 @@
     "top_productos": [
       {
         "nombre": "Llave del Banco de la Amistad nº 1 · Llavero +one numerado",
-        "unidades": 2,
-        "ventas": 24.0,
+        "unidades": 6,
+        "ventas": 72.0,
         "vendor": "You Are Not Alone Project"
       },
       {
@@ -61,16 +61,16 @@
     ],
     "top_skus": [
       {
+        "sku": "(sin SKU)",
+        "unidades": 6,
+        "ventas": 72.0,
+        "title": "Llave del Banco de la Amistad nº 1 · Llavero +one numerado"
+      },
+      {
         "sku": "(sin SKU) - Beige / XS",
         "unidades": 3,
         "ventas": 147.0,
         "title": "Camiseta Con uno basta"
-      },
-      {
-        "sku": "(sin SKU)",
-        "unidades": 2,
-        "ventas": 24.0,
-        "title": "Llave del Banco de la Amistad nº 1 · Llavero +one numerado"
       },
       {
         "sku": "(sin SKU) - Beige / S",
@@ -82,25 +82,25 @@
     "canales": [
       {
         "canal": "web",
-        "ordenes": 3,
-        "ventas_brutas": 252.99
+        "ordenes": 5,
+        "ventas_brutas": 300.99
       }
     ],
     "codigos_descuento": []
   },
   "meta": {
-    "gasto_total_ytd": 645.97,
+    "gasto_total_ytd": 645.96,
     "purchases_total_ytd": 2,
     "cpa": 322.98,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
         "account_id": "act_26824778487134439",
-        "gasto": 645.97,
+        "gasto": 645.96,
         "impressions": 58407,
         "clicks": 1756,
         "purchases": 2,
-        "cpa": 645.97,
+        "cpa": 645.96,
         "reach": 34999,
         "frequency": 1.668819,
         "ctr": 3.006489,
@@ -126,10 +126,10 @@
     }
   },
   "kpis_negocio": {
-    "roas_ytd": 0.37,
-    "ticket_promedio": 77.66,
-    "tasa_descuento": 0.0948,
-    "unidades_por_orden": 2.33
+    "roas_ytd": 0.45,
+    "ticket_promedio": 56.8,
+    "tasa_descuento": 0.1063,
+    "unidades_por_orden": 2.2
   },
   "daily": {
     "2026-05-16": {
@@ -390,6 +390,18 @@
       "descuentos": 4.0,
       "unidades": 2,
       "ordenes": 1,
+      "meta_gasto": 0.0,
+      "meta_purchases": 0,
+      "meta_clicks": 0,
+      "meta_impressions": 0,
+      "meta_reach": 0
+    },
+    "2026-12-10": {
+      "ventas_brutas": 48.0,
+      "ventas_netas": 50.99,
+      "descuentos": 8.0,
+      "unidades": 4,
+      "ordenes": 2,
       "meta_gasto": 0.0,
       "meta_purchases": 0,
       "meta_clicks": 0,
@@ -891,7 +903,7 @@
       "current_estimated_clicks_per_month": 84,
       "opportunity_volume_per_month": 1340,
       "assumptions": {
-        "ticket_promedio_eur": 77.66333333333334,
+        "ticket_promedio_eur": 56.79600000000001,
         "conversion_rate": 0.02,
         "ctr_table": "Google avg (pos 1=30%, pos 5=5%, pos 10=1.8%)"
       },
@@ -903,7 +915,7 @@
           "additional_clicks_per_month": 24,
           "total_clicks_per_month": 108,
           "estimated_sales_per_month": 2,
-          "estimated_revenue_eur_per_month": 155
+          "estimated_revenue_eur_per_month": 114
         },
         {
           "name": "Realista",
@@ -912,7 +924,7 @@
           "additional_clicks_per_month": 67,
           "total_clicks_per_month": 151,
           "estimated_sales_per_month": 3,
-          "estimated_revenue_eur_per_month": 233
+          "estimated_revenue_eur_per_month": 170
         },
         {
           "name": "Optimista",
@@ -921,7 +933,7 @@
           "additional_clicks_per_month": 134,
           "total_clicks_per_month": 218,
           "estimated_sales_per_month": 4,
-          "estimated_revenue_eur_per_month": 311
+          "estimated_revenue_eur_per_month": 227
         }
       ]
     },
@@ -946,29 +958,11 @@
     "hoy": {
       "alcance": [],
       "ventas": [
-        "👑 La prenda más querida hoy: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 2 unidades. Esa frase está conectando."
-      ],
-      "eficiencia": [],
-      "seo": [
-        "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
-        "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
-        "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
-      ],
-      "all": [
-        "👑 La prenda más querida hoy: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 2 unidades. Esa frase está conectando.",
-        "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
-        "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
-        "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
-      ]
-    },
-    "semana": {
-      "alcance": [],
-      "ventas": [
-        "🌟 2 prendas vendidas esta semana — 2 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 24 € esta semana — cada euro sostiene la causa.",
-        "🛍️ 1 pedidos esta semana — 1 decisiones de unirse.",
-        "🎫 Ticket promedio 24 € — accesible, como queremos que sea.",
-        "👑 La prenda más querida esta semana: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 2 unidades. Esa frase está conectando.",
+        "🌟 4 prendas vendidas hoy — 4 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 51 € hoy — cada euro sostiene la causa.",
+        "🛍️ 2 pedidos hoy — 2 decisiones de unirse.",
+        "🎫 Ticket promedio 25 € — accesible, como queremos que sea.",
+        "👑 La prenda más querida hoy: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 6 unidades. Esa frase está conectando.",
         "🎟️ 16,7% en descuentos — empuje fuerte de promociones, ojo con el margen."
       ],
       "eficiencia": [],
@@ -978,11 +972,39 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "🌟 2 prendas vendidas esta semana — 2 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 24 € esta semana — cada euro sostiene la causa.",
-        "🛍️ 1 pedidos esta semana — 1 decisiones de unirse.",
-        "🎫 Ticket promedio 24 € — accesible, como queremos que sea.",
-        "👑 La prenda más querida esta semana: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 2 unidades. Esa frase está conectando.",
+        "🌟 4 prendas vendidas hoy — 4 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 51 € hoy — cada euro sostiene la causa.",
+        "🛍️ 2 pedidos hoy — 2 decisiones de unirse.",
+        "🎫 Ticket promedio 25 € — accesible, como queremos que sea.",
+        "👑 La prenda más querida hoy: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 6 unidades. Esa frase está conectando.",
+        "🎟️ 16,7% en descuentos — empuje fuerte de promociones, ojo con el margen.",
+        "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
+        "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
+        "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
+      ]
+    },
+    "semana": {
+      "alcance": [],
+      "ventas": [
+        "🌟 6 prendas vendidas esta semana — 6 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 75 € esta semana — cada euro sostiene la causa.",
+        "🛍️ 3 pedidos esta semana — 3 decisiones de unirse.",
+        "🎫 Ticket promedio 25 € — accesible, como queremos que sea.",
+        "👑 La prenda más querida esta semana: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 6 unidades. Esa frase está conectando.",
+        "🎟️ 16,7% en descuentos — empuje fuerte de promociones, ojo con el margen."
+      ],
+      "eficiencia": [],
+      "seo": [
+        "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
+        "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
+        "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
+      ],
+      "all": [
+        "🌟 6 prendas vendidas esta semana — 6 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 75 € esta semana — cada euro sostiene la causa.",
+        "🛍️ 3 pedidos esta semana — 3 decisiones de unirse.",
+        "🎫 Ticket promedio 25 € — accesible, como queremos que sea.",
+        "👑 La prenda más querida esta semana: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 6 unidades. Esa frase está conectando.",
         "🎟️ 16,7% en descuentos — empuje fuerte de promociones, ojo con el margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
@@ -992,11 +1014,11 @@
     "mes": {
       "alcance": [],
       "ventas": [
-        "🌟 2 prendas vendidas este mes — 2 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 24 € este mes — cada euro sostiene la causa.",
-        "🛍️ 1 pedidos este mes — 1 decisiones de unirse.",
-        "🎫 Ticket promedio 24 € — accesible, como queremos que sea.",
-        "👑 La prenda más querida este mes: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 2 unidades. Esa frase está conectando.",
+        "🌟 6 prendas vendidas este mes — 6 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 75 € este mes — cada euro sostiene la causa.",
+        "🛍️ 3 pedidos este mes — 3 decisiones de unirse.",
+        "🎫 Ticket promedio 25 € — accesible, como queremos que sea.",
+        "👑 La prenda más querida este mes: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 6 unidades. Esa frase está conectando.",
         "🎟️ 16,7% en descuentos — empuje fuerte de promociones, ojo con el margen."
       ],
       "eficiencia": [],
@@ -1006,11 +1028,11 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "🌟 2 prendas vendidas este mes — 2 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 24 € este mes — cada euro sostiene la causa.",
-        "🛍️ 1 pedidos este mes — 1 decisiones de unirse.",
-        "🎫 Ticket promedio 24 € — accesible, como queremos que sea.",
-        "👑 La prenda más querida este mes: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 2 unidades. Esa frase está conectando.",
+        "🌟 6 prendas vendidas este mes — 6 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 75 € este mes — cada euro sostiene la causa.",
+        "🛍️ 3 pedidos este mes — 3 decisiones de unirse.",
+        "🎫 Ticket promedio 25 € — accesible, como queremos que sea.",
+        "👑 La prenda más querida este mes: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 6 unidades. Esa frase está conectando.",
         "🎟️ 16,7% en descuentos — empuje fuerte de promociones, ojo con el margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
@@ -1026,17 +1048,17 @@
         "🖱️ 1.756 clics este año — el mensaje resuena fuerte."
       ],
       "ventas": [
-        "🌟 7 prendas vendidas este año — 7 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 233 € este año — cada euro sostiene la causa.",
-        "🛍️ 3 pedidos este año — 3 decisiones de unirse.",
-        "🎫 Ticket 78 € — la comunidad apuesta fuerte por la marca.",
-        "👑 La prenda más querida este año: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 2 unidades. Esa frase está conectando.",
-        "🎟️ 9,5% en descuentos — equilibrio sano entre captación y margen."
+        "🌟 11 prendas este año — 11 historias caminando por ahí con el mensaje.",
+        "💶 284 € este año — cada euro sostiene la causa.",
+        "🛍️ 5 pedidos este año — 5 decisiones de unirse.",
+        "🎫 Ticket 57 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
+        "👑 La prenda más querida este año: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 6 unidades. Esa frase está conectando.",
+        "🎟️ 10,6% en descuentos — equilibrio sano entre captación y margen."
       ],
       "eficiencia": [
         "📉 ROAS 0,4x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
-        "⚠️ CPA 211 € cerca o sobre el ticket 78 € — captar nuevos clientes está saliendo caro. Toca revisar.",
-        "🎯 Meta atribuye 2 compras este año; Shopify confirma 3 pedidos. Coincidencia del 67%, los anuncios traen ventas reales.",
+        "⚠️ CPA 127 € cerca o sobre el ticket 57 € — captar nuevos clientes está saliendo caro. Toca revisar.",
+        "🎯 Meta atribuye 2 compras este año; Shopify confirma 5 pedidos. Coincidencia del 40%, los anuncios traen ventas reales.",
         "💸 633 € en Meta este año — sembrando audiencia."
       ],
       "seo": [
@@ -1050,15 +1072,15 @@
         "🌱 Frecuencia 1,4x — seguimos abriendo puertas a personas nuevas.",
         "🎯 CTR 3,01% — uno de cada 33 que ven el anuncio quiere saber más. Conexión auténtica.",
         "🖱️ 1.756 clics este año — el mensaje resuena fuerte.",
-        "🌟 7 prendas vendidas este año — 7 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 233 € este año — cada euro sostiene la causa.",
-        "🛍️ 3 pedidos este año — 3 decisiones de unirse.",
-        "🎫 Ticket 78 € — la comunidad apuesta fuerte por la marca.",
-        "👑 La prenda más querida este año: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 2 unidades. Esa frase está conectando.",
-        "🎟️ 9,5% en descuentos — equilibrio sano entre captación y margen.",
+        "🌟 11 prendas este año — 11 historias caminando por ahí con el mensaje.",
+        "💶 284 € este año — cada euro sostiene la causa.",
+        "🛍️ 5 pedidos este año — 5 decisiones de unirse.",
+        "🎫 Ticket 57 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
+        "👑 La prenda más querida este año: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 6 unidades. Esa frase está conectando.",
+        "🎟️ 10,6% en descuentos — equilibrio sano entre captación y margen.",
         "📉 ROAS 0,4x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
-        "⚠️ CPA 211 € cerca o sobre el ticket 78 € — captar nuevos clientes está saliendo caro. Toca revisar.",
-        "🎯 Meta atribuye 2 compras este año; Shopify confirma 3 pedidos. Coincidencia del 67%, los anuncios traen ventas reales.",
+        "⚠️ CPA 127 € cerca o sobre el ticket 57 € — captar nuevos clientes está saliendo caro. Toca revisar.",
+        "🎯 Meta atribuye 2 compras este año; Shopify confirma 5 pedidos. Coincidencia del 40%, los anuncios traen ventas reales.",
         "💸 633 € en Meta este año — sembrando audiencia.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
