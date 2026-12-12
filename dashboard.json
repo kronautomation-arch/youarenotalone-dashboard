@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:40:08+01:00",
+  "updated_at": "2026-12-12T01:01:39+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -89,18 +89,18 @@
     "codigos_descuento": []
   },
   "meta": {
-    "gasto_total_ytd": 646.03,
+    "gasto_total_ytd": 646.1,
     "purchases_total_ytd": 2,
-    "cpa": 323.02,
+    "cpa": 323.05,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
         "account_id": "act_26824778487134439",
-        "gasto": 646.03,
+        "gasto": 646.1,
         "impressions": 58407,
         "clicks": 1756,
         "purchases": 2,
-        "cpa": 646.03,
+        "cpa": 646.1,
         "reach": 34999,
         "frequency": 1.668819,
         "ctr": 3.006489,
@@ -121,7 +121,7 @@
       "from": "COP",
       "to": "EUR",
       "method": "daily_historical_rates",
-      "avg_rate": 0.00025244,
+      "avg_rate": 0.00025246,
       "source": "fawazahmed0/exchange-api"
     }
   },
@@ -970,12 +970,7 @@
     "hoy": {
       "alcance": [],
       "ventas": [
-        "🌟 4 prendas vendidas hoy — 4 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 48 € hoy — cada euro sostiene la causa.",
-        "🛍️ 2 pedidos hoy — 2 decisiones de unirse.",
-        "🎫 Ticket promedio 24 € — accesible, como queremos que sea.",
-        "👑 La prenda más querida hoy: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 10 unidades. Esa frase está conectando.",
-        "🎟️ 16,7% en descuentos — empuje fuerte de promociones, ojo con el margen."
+        "👑 La prenda más querida hoy: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 10 unidades. Esa frase está conectando."
       ],
       "eficiencia": [],
       "seo": [
@@ -984,12 +979,7 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "🌟 4 prendas vendidas hoy — 4 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 48 € hoy — cada euro sostiene la causa.",
-        "🛍️ 2 pedidos hoy — 2 decisiones de unirse.",
-        "🎫 Ticket promedio 24 € — accesible, como queremos que sea.",
         "👑 La prenda más querida hoy: «Llave del Banco de la Amistad nº 1 · Llavero +one numerado» con 10 unidades. Esa frase está conectando.",
-        "🎟️ 16,7% en descuentos — empuje fuerte de promociones, ojo con el margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
