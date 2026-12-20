@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:48:43+01:00",
+  "updated_at": "2026-12-20T12:23:32+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -11,15 +11,15 @@
   "config": {
     "marca": "Youarenotalone",
     "pais": "España",
-    "ticket_promedio": 34.58,
+    "ticket_promedio": 32.37,
     "fuente_primaria": "shopify"
   },
   "shopify": {
-    "ventas_brutas_ytd": 600.99,
-    "ventas_netas_ytd": 587.86,
-    "descuentos_ytd": 75.99,
-    "unidades_ytd": 36,
-    "ordenes_ytd": 17,
+    "ventas_brutas_ytd": 519.0,
+    "ventas_netas_ytd": 517.86,
+    "descuentos_ytd": 64.0,
+    "unidades_ytd": 34,
+    "ordenes_ytd": 16,
     "canceladas": {
       "ordenes": 0,
       "monto": 0.0
@@ -47,21 +47,21 @@
         "vendor": "You Are Not Alone Project"
       },
       {
+        "nombre": "Sudadera Sé +ONE",
+        "unidades": 1,
+        "ventas": 69.0,
+        "vendor": "Mi tienda"
+      },
+      {
         "nombre": "Camiseta Con uno basta",
-        "unidades": 2,
-        "ventas": 78.0,
+        "unidades": 1,
+        "ventas": 39.0,
         "vendor": "Mi tienda"
       },
       {
         "nombre": "Camiseta Te vemos",
-        "unidades": 2,
-        "ventas": 78.0,
-        "vendor": "Mi tienda"
-      },
-      {
-        "nombre": "Sudadera Sé +ONE",
         "unidades": 1,
-        "ventas": 69.0,
+        "ventas": 39.0,
         "vendor": "Mi tienda"
       }
     ],
@@ -74,39 +74,39 @@
       },
       {
         "sku": "(sin SKU) - Beige / XS",
-        "unidades": 3,
-        "ventas": 147.0,
+        "unidades": 2,
+        "ventas": 108.0,
         "title": "Camiseta Con uno basta"
       },
       {
         "sku": "(sin SKU) - Beige / S",
-        "unidades": 2,
-        "ventas": 78.0,
+        "unidades": 1,
+        "ventas": 39.0,
         "title": "Camiseta Te vemos"
       }
     ],
     "canales": [
       {
         "canal": "web",
-        "ordenes": 17,
-        "ventas_brutas": 600.99
+        "ordenes": 16,
+        "ventas_brutas": 519.0
       }
     ],
     "codigos_descuento": []
   },
   "meta": {
-    "gasto_total_ytd": 646.97,
+    "gasto_total_ytd": 647.12,
     "purchases_total_ytd": 2,
-    "cpa": 323.49,
+    "cpa": 323.56,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
         "account_id": "act_26824778487134439",
-        "gasto": 646.97,
+        "gasto": 647.12,
         "impressions": 58407,
         "clicks": 1756,
         "purchases": 2,
-        "cpa": 646.97,
+        "cpa": 647.12,
         "reach": 34999,
         "frequency": 1.668819,
         "ctr": 3.006489,
@@ -121,20 +121,20 @@
       "ctr": 3.006488948242505,
       "cpm": 11.08,
       "frequency": 1.6688191091174034,
-      "cpc": 0.3684
+      "cpc": 0.3685
     },
     "currency_conversion": {
       "from": "COP",
       "to": "EUR",
       "method": "daily_historical_rates",
-      "avg_rate": 0.0002528,
+      "avg_rate": 0.00025286,
       "source": "fawazahmed0/exchange-api"
     }
   },
   "kpis_negocio": {
-    "roas_ytd": 0.93,
-    "ticket_promedio": 34.58,
-    "tasa_descuento": 0.1264,
+    "roas_ytd": 0.82,
+    "ticket_promedio": 32.37,
+    "tasa_descuento": 0.1233,
     "unidades_por_orden": 2.12
   },
   "daily": {
@@ -365,18 +365,6 @@
       "meta_clicks": 0,
       "meta_impressions": 141,
       "meta_reach": 132
-    },
-    "2026-10-21": {
-      "ventas_brutas": 81.99,
-      "ventas_netas": 70.0,
-      "descuentos": 11.99,
-      "unidades": 2,
-      "ordenes": 1,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
     },
     "2026-11-17": {
       "ventas_brutas": 147.0,
@@ -969,7 +957,7 @@
       "current_estimated_clicks_per_month": 84,
       "opportunity_volume_per_month": 1340,
       "assumptions": {
-        "ticket_promedio_eur": 34.58,
+        "ticket_promedio_eur": 32.36625,
         "conversion_rate": 0.02,
         "ctr_table": "Google avg (pos 1=30%, pos 5=5%, pos 10=1.8%)"
       },
@@ -981,7 +969,7 @@
           "additional_clicks_per_month": 24,
           "total_clicks_per_month": 108,
           "estimated_sales_per_month": 2,
-          "estimated_revenue_eur_per_month": 69
+          "estimated_revenue_eur_per_month": 65
         },
         {
           "name": "Realista",
@@ -990,7 +978,7 @@
           "additional_clicks_per_month": 67,
           "total_clicks_per_month": 151,
           "estimated_sales_per_month": 3,
-          "estimated_revenue_eur_per_month": 104
+          "estimated_revenue_eur_per_month": 97
         },
         {
           "name": "Optimista",
@@ -999,7 +987,7 @@
           "additional_clicks_per_month": 134,
           "total_clicks_per_month": 218,
           "estimated_sales_per_month": 4,
-          "estimated_revenue_eur_per_month": 138
+          "estimated_revenue_eur_per_month": 129
         }
       ]
     },
@@ -1104,17 +1092,17 @@
         "🖱️ 1.756 clics este año — el mensaje resuena fuerte."
       ],
       "ventas": [
-        "🌟 36 prendas este año — 36 historias caminando por ahí con el mensaje.",
-        "💶 588 € este año — cada euro sostiene la causa.",
-        "🛍️ 17 pedidos este año — 17 decisiones de unirse.",
-        "🎫 Ticket 35 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
+        "🌟 34 prendas este año — 34 historias caminando por ahí con el mensaje.",
+        "💶 518 € este año — cada euro sostiene la causa.",
+        "🛍️ 16 pedidos este año — 16 decisiones de unirse.",
+        "🎫 Ticket 32 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
         "👑 La prenda más querida este año: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando.",
-        "🎟️ 12,6% en descuentos — equilibrio sano entre captación y margen."
+        "🎟️ 12,3% en descuentos — equilibrio sano entre captación y margen."
       ],
       "eficiencia": [
-        "📉 ROAS 0,9x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
-        "⚠️ CPA 37 € cerca o sobre el ticket 35 € — captar nuevos clientes está saliendo caro. Toca revisar.",
-        "🎯 Meta atribuye 2 compras este año; Shopify confirma 17 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
+        "📉 ROAS 0,8x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
+        "⚠️ CPA 40 € cerca o sobre el ticket 32 € — captar nuevos clientes está saliendo caro. Toca revisar.",
+        "🎯 Meta atribuye 2 compras este año; Shopify confirma 16 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
         "💸 633 € en Meta este año — sembrando audiencia."
       ],
       "seo": [
@@ -1128,15 +1116,15 @@
         "🌱 Frecuencia 1,4x — seguimos abriendo puertas a personas nuevas.",
         "🎯 CTR 3,01% — uno de cada 33 que ven el anuncio quiere saber más. Conexión auténtica.",
         "🖱️ 1.756 clics este año — el mensaje resuena fuerte.",
-        "🌟 36 prendas este año — 36 historias caminando por ahí con el mensaje.",
-        "💶 588 € este año — cada euro sostiene la causa.",
-        "🛍️ 17 pedidos este año — 17 decisiones de unirse.",
-        "🎫 Ticket 35 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
+        "🌟 34 prendas este año — 34 historias caminando por ahí con el mensaje.",
+        "💶 518 € este año — cada euro sostiene la causa.",
+        "🛍️ 16 pedidos este año — 16 decisiones de unirse.",
+        "🎫 Ticket 32 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
         "👑 La prenda más querida este año: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando.",
-        "🎟️ 12,6% en descuentos — equilibrio sano entre captación y margen.",
-        "📉 ROAS 0,9x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
-        "⚠️ CPA 37 € cerca o sobre el ticket 35 € — captar nuevos clientes está saliendo caro. Toca revisar.",
-        "🎯 Meta atribuye 2 compras este año; Shopify confirma 17 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
+        "🎟️ 12,3% en descuentos — equilibrio sano entre captación y margen.",
+        "📉 ROAS 0,8x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
+        "⚠️ CPA 40 € cerca o sobre el ticket 32 € — captar nuevos clientes está saliendo caro. Toca revisar.",
+        "🎯 Meta atribuye 2 compras este año; Shopify confirma 16 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
         "💸 633 € en Meta este año — sembrando audiencia.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
