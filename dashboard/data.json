@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:58:25+01:00",
+  "updated_at": "2026-12-24T13:57:23+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -11,15 +11,15 @@
   "config": {
     "marca": "Youarenotalone",
     "pais": "España",
-    "ticket_promedio": 32.37,
+    "ticket_promedio": 36.82,
     "fuente_primaria": "shopify"
   },
   "shopify": {
-    "ventas_brutas_ytd": 519.0,
-    "ventas_netas_ytd": 517.86,
-    "descuentos_ytd": 64.0,
-    "unidades_ytd": 34,
-    "ordenes_ytd": 16,
+    "ventas_brutas_ytd": 639.0,
+    "ventas_netas_ytd": 625.86,
+    "descuentos_ytd": 76.0,
+    "unidades_ytd": 37,
+    "ordenes_ytd": 17,
     "canceladas": {
       "ordenes": 0,
       "monto": 0.0
@@ -36,8 +36,8 @@
     "top_productos": [
       {
         "nombre": "Llavero Banco de la Amistad · Drop 01",
-        "unidades": 21,
-        "ventas": 252.0,
+        "unidades": 22,
+        "ventas": 264.0,
         "vendor": "You Are Not Alone Project"
       },
       {
@@ -45,6 +45,18 @@
         "unidades": 10,
         "ventas": 120.0,
         "vendor": "You Are Not Alone Project"
+      },
+      {
+        "nombre": "Sudadera Me importas",
+        "unidades": 1,
+        "ventas": 69.0,
+        "vendor": "Mi tienda"
+      },
+      {
+        "nombre": "Camiseta Tu presencia cuenta",
+        "unidades": 1,
+        "ventas": 39.0,
+        "vendor": "You are alone project"
       },
       {
         "nombre": "Sudadera Sé +ONE",
@@ -68,8 +80,8 @@
     "top_skus": [
       {
         "sku": "(sin SKU)",
-        "unidades": 31,
-        "ventas": 372.0,
+        "unidades": 32,
+        "ventas": 384.0,
         "title": "Llave del Banco de la Amistad nº 1 · Llavero +one numerado"
       },
       {
@@ -77,6 +89,18 @@
         "unidades": 2,
         "ventas": 108.0,
         "title": "Camiseta Con uno basta"
+      },
+      {
+        "sku": "(sin SKU) - Azul marino / 4XL",
+        "unidades": 1,
+        "ventas": 69.0,
+        "title": "Sudadera Me importas"
+      },
+      {
+        "sku": "(sin SKU) - Beige / 2XL",
+        "unidades": 1,
+        "ventas": 39.0,
+        "title": "Camiseta Tu presencia cuenta"
       },
       {
         "sku": "(sin SKU) - Beige / S",
@@ -88,25 +112,25 @@
     "canales": [
       {
         "canal": "web",
-        "ordenes": 16,
-        "ventas_brutas": 519.0
+        "ordenes": 17,
+        "ventas_brutas": 639.0
       }
     ],
     "codigos_descuento": []
   },
   "meta": {
-    "gasto_total_ytd": 647.51,
+    "gasto_total_ytd": 647.65,
     "purchases_total_ytd": 2,
-    "cpa": 323.76,
+    "cpa": 323.83,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
         "account_id": "act_26824778487134439",
-        "gasto": 647.51,
+        "gasto": 647.65,
         "impressions": 58407,
         "clicks": 1756,
         "purchases": 2,
-        "cpa": 647.51,
+        "cpa": 647.65,
         "reach": 34999,
         "frequency": 1.668819,
         "ctr": 3.006489,
@@ -121,21 +145,21 @@
       "ctr": 3.006488948242505,
       "cpm": 11.09,
       "frequency": 1.6688191091174034,
-      "cpc": 0.3687
+      "cpc": 0.3688
     },
     "currency_conversion": {
       "from": "COP",
       "to": "EUR",
       "method": "daily_historical_rates",
-      "avg_rate": 0.00025301,
+      "avg_rate": 0.00025307,
       "source": "fawazahmed0/exchange-api"
     }
   },
   "kpis_negocio": {
-    "roas_ytd": 0.82,
-    "ticket_promedio": 32.37,
-    "tasa_descuento": 0.1233,
-    "unidades_por_orden": 2.12
+    "roas_ytd": 0.99,
+    "ticket_promedio": 36.82,
+    "tasa_descuento": 0.1189,
+    "unidades_por_orden": 2.18
   },
   "daily": {
     "2026-05-16": {
@@ -456,6 +480,18 @@
       "descuentos": 8.0,
       "unidades": 6,
       "ordenes": 2,
+      "meta_gasto": 0.0,
+      "meta_purchases": 0,
+      "meta_clicks": 0,
+      "meta_impressions": 0,
+      "meta_reach": 0
+    },
+    "2026-12-24": {
+      "ventas_brutas": 120.0,
+      "ventas_netas": 108.0,
+      "descuentos": 12.0,
+      "unidades": 3,
+      "ordenes": 1,
       "meta_gasto": 0.0,
       "meta_purchases": 0,
       "meta_clicks": 0,
@@ -957,7 +993,7 @@
       "current_estimated_clicks_per_month": 84,
       "opportunity_volume_per_month": 1340,
       "assumptions": {
-        "ticket_promedio_eur": 32.36625,
+        "ticket_promedio_eur": 36.815294117647056,
         "conversion_rate": 0.02,
         "ctr_table": "Google avg (pos 1=30%, pos 5=5%, pos 10=1.8%)"
       },
@@ -969,7 +1005,7 @@
           "additional_clicks_per_month": 24,
           "total_clicks_per_month": 108,
           "estimated_sales_per_month": 2,
-          "estimated_revenue_eur_per_month": 65
+          "estimated_revenue_eur_per_month": 74
         },
         {
           "name": "Realista",
@@ -978,7 +1014,7 @@
           "additional_clicks_per_month": 67,
           "total_clicks_per_month": 151,
           "estimated_sales_per_month": 3,
-          "estimated_revenue_eur_per_month": 97
+          "estimated_revenue_eur_per_month": 110
         },
         {
           "name": "Optimista",
@@ -987,7 +1023,7 @@
           "additional_clicks_per_month": 134,
           "total_clicks_per_month": 218,
           "estimated_sales_per_month": 4,
-          "estimated_revenue_eur_per_month": 129
+          "estimated_revenue_eur_per_month": 147
         }
       ]
     },
@@ -1012,7 +1048,12 @@
     "hoy": {
       "alcance": [],
       "ventas": [
-        "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando."
+        "🌟 3 prendas vendidas hoy — 3 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 108 € hoy — cada euro sostiene la causa.",
+        "🛍️ 1 pedidos hoy — 1 decisiones de unirse.",
+        "🎫 Ticket 108 € — la comunidad apuesta fuerte por la marca.",
+        "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
+        "🎟️ 10,0% en descuentos — equilibrio sano entre captación y margen."
       ],
       "eficiencia": [],
       "seo": [
@@ -1021,7 +1062,12 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando.",
+        "🌟 3 prendas vendidas hoy — 3 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 108 € hoy — cada euro sostiene la causa.",
+        "🛍️ 1 pedidos hoy — 1 decisiones de unirse.",
+        "🎫 Ticket 108 € — la comunidad apuesta fuerte por la marca.",
+        "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
+        "🎟️ 10,0% en descuentos — equilibrio sano entre captación y margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
@@ -1030,7 +1076,12 @@
     "semana": {
       "alcance": [],
       "ventas": [
-        "👑 La prenda más querida esta semana: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando."
+        "🌟 3 prendas vendidas esta semana — 3 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 108 € esta semana — cada euro sostiene la causa.",
+        "🛍️ 1 pedidos esta semana — 1 decisiones de unirse.",
+        "🎫 Ticket 108 € — la comunidad apuesta fuerte por la marca.",
+        "👑 La prenda más querida esta semana: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
+        "🎟️ 10,0% en descuentos — equilibrio sano entre captación y margen."
       ],
       "eficiencia": [],
       "seo": [
@@ -1039,7 +1090,12 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "👑 La prenda más querida esta semana: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando.",
+        "🌟 3 prendas vendidas esta semana — 3 personas hoy llevan puesto un recordatorio de que importan.",
+        "💶 108 € esta semana — cada euro sostiene la causa.",
+        "🛍️ 1 pedidos esta semana — 1 decisiones de unirse.",
+        "🎫 Ticket 108 € — la comunidad apuesta fuerte por la marca.",
+        "👑 La prenda más querida esta semana: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
+        "🎟️ 10,0% en descuentos — equilibrio sano entre captación y margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
@@ -1048,12 +1104,12 @@
     "mes": {
       "alcance": [],
       "ventas": [
-        "🌟 31 prendas este mes — 31 historias caminando por ahí con el mensaje.",
-        "💶 379 € este mes — cada euro sostiene la causa.",
-        "🛍️ 15 pedidos este mes — 15 decisiones de unirse.",
-        "🎫 Ticket promedio 25 € — accesible, como queremos que sea.",
-        "👑 La prenda más querida este mes: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando.",
-        "🎟️ 15,1% en descuentos — empuje fuerte de promociones, ojo con el margen."
+        "🌟 34 prendas este mes — 34 historias caminando por ahí con el mensaje.",
+        "💶 487 € este mes — cada euro sostiene la causa.",
+        "🛍️ 16 pedidos este mes — 16 decisiones de unirse.",
+        "🎫 Ticket 30 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
+        "👑 La prenda más querida este mes: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
+        "🎟️ 13,8% en descuentos — equilibrio sano entre captación y margen."
       ],
       "eficiencia": [],
       "seo": [
@@ -1062,12 +1118,12 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "🌟 31 prendas este mes — 31 historias caminando por ahí con el mensaje.",
-        "💶 379 € este mes — cada euro sostiene la causa.",
-        "🛍️ 15 pedidos este mes — 15 decisiones de unirse.",
-        "🎫 Ticket promedio 25 € — accesible, como queremos que sea.",
-        "👑 La prenda más querida este mes: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando.",
-        "🎟️ 15,1% en descuentos — empuje fuerte de promociones, ojo con el margen.",
+        "🌟 34 prendas este mes — 34 historias caminando por ahí con el mensaje.",
+        "💶 487 € este mes — cada euro sostiene la causa.",
+        "🛍️ 16 pedidos este mes — 16 decisiones de unirse.",
+        "🎫 Ticket 30 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
+        "👑 La prenda más querida este mes: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
+        "🎟️ 13,8% en descuentos — equilibrio sano entre captación y margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
@@ -1082,17 +1138,17 @@
         "🖱️ 1.756 clics este año — el mensaje resuena fuerte."
       ],
       "ventas": [
-        "🌟 34 prendas este año — 34 historias caminando por ahí con el mensaje.",
-        "💶 518 € este año — cada euro sostiene la causa.",
-        "🛍️ 16 pedidos este año — 16 decisiones de unirse.",
-        "🎫 Ticket 32 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
-        "👑 La prenda más querida este año: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando.",
-        "🎟️ 12,3% en descuentos — equilibrio sano entre captación y margen."
+        "🌟 37 prendas este año — 37 historias caminando por ahí con el mensaje.",
+        "💶 626 € este año — cada euro sostiene la causa.",
+        "🛍️ 17 pedidos este año — 17 decisiones de unirse.",
+        "🎫 Ticket 37 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
+        "👑 La prenda más querida este año: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
+        "🎟️ 11,9% en descuentos — equilibrio sano entre captación y margen."
       ],
       "eficiencia": [
-        "📉 ROAS 0,8x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
-        "⚠️ CPA 40 € cerca o sobre el ticket 32 € — captar nuevos clientes está saliendo caro. Toca revisar.",
-        "🎯 Meta atribuye 2 compras este año; Shopify confirma 16 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
+        "📉 ROAS 1,0x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
+        "⚠️ CPA 37 € cerca o sobre el ticket 37 € — captar nuevos clientes está saliendo caro. Toca revisar.",
+        "🎯 Meta atribuye 2 compras este año; Shopify confirma 17 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
         "💸 633 € en Meta este año — sembrando audiencia."
       ],
       "seo": [
@@ -1106,15 +1162,15 @@
         "🌱 Frecuencia 1,4x — seguimos abriendo puertas a personas nuevas.",
         "🎯 CTR 3,01% — uno de cada 33 que ven el anuncio quiere saber más. Conexión auténtica.",
         "🖱️ 1.756 clics este año — el mensaje resuena fuerte.",
-        "🌟 34 prendas este año — 34 historias caminando por ahí con el mensaje.",
-        "💶 518 € este año — cada euro sostiene la causa.",
-        "🛍️ 16 pedidos este año — 16 decisiones de unirse.",
-        "🎫 Ticket 32 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
-        "👑 La prenda más querida este año: «Llavero Banco de la Amistad · Drop 01» con 21 unidades. Esa frase está conectando.",
-        "🎟️ 12,3% en descuentos — equilibrio sano entre captación y margen.",
-        "📉 ROAS 0,8x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
-        "⚠️ CPA 40 € cerca o sobre el ticket 32 € — captar nuevos clientes está saliendo caro. Toca revisar.",
-        "🎯 Meta atribuye 2 compras este año; Shopify confirma 16 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
+        "🌟 37 prendas este año — 37 historias caminando por ahí con el mensaje.",
+        "💶 626 € este año — cada euro sostiene la causa.",
+        "🛍️ 17 pedidos este año — 17 decisiones de unirse.",
+        "🎫 Ticket 37 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
+        "👑 La prenda más querida este año: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
+        "🎟️ 11,9% en descuentos — equilibrio sano entre captación y margen.",
+        "📉 ROAS 1,0x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
+        "⚠️ CPA 37 € cerca o sobre el ticket 37 € — captar nuevos clientes está saliendo caro. Toca revisar.",
+        "🎯 Meta atribuye 2 compras este año; Shopify confirma 17 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
         "💸 633 € en Meta este año — sembrando audiencia.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
