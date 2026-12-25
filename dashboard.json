@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:56:06+01:00",
+  "updated_at": "2026-12-25T13:50:27+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -119,18 +119,18 @@
     "codigos_descuento": []
   },
   "meta": {
-    "gasto_total_ytd": 647.65,
+    "gasto_total_ytd": 647.81,
     "purchases_total_ytd": 2,
-    "cpa": 323.83,
+    "cpa": 323.9,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
         "account_id": "act_26824778487134439",
-        "gasto": 647.65,
+        "gasto": 647.81,
         "impressions": 58407,
         "clicks": 1756,
         "purchases": 2,
-        "cpa": 647.65,
+        "cpa": 647.81,
         "reach": 34999,
         "frequency": 1.668819,
         "ctr": 3.006489,
@@ -145,13 +145,13 @@
       "ctr": 3.006488948242505,
       "cpm": 11.09,
       "frequency": 1.6688191091174034,
-      "cpc": 0.3688
+      "cpc": 0.3689
     },
     "currency_conversion": {
       "from": "COP",
       "to": "EUR",
       "method": "daily_historical_rates",
-      "avg_rate": 0.00025307,
+      "avg_rate": 0.00025313,
       "source": "fawazahmed0/exchange-api"
     }
   },
@@ -1048,12 +1048,7 @@
     "hoy": {
       "alcance": [],
       "ventas": [
-        "🌟 3 prendas vendidas hoy — 3 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 108 € hoy — cada euro sostiene la causa.",
-        "🛍️ 1 pedidos hoy — 1 decisiones de unirse.",
-        "🎫 Ticket 108 € — la comunidad apuesta fuerte por la marca.",
-        "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
-        "🎟️ 10,0% en descuentos — equilibrio sano entre captación y margen."
+        "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando."
       ],
       "eficiencia": [],
       "seo": [
@@ -1062,12 +1057,7 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "🌟 3 prendas vendidas hoy — 3 personas hoy llevan puesto un recordatorio de que importan.",
-        "💶 108 € hoy — cada euro sostiene la causa.",
-        "🛍️ 1 pedidos hoy — 1 decisiones de unirse.",
-        "🎫 Ticket 108 € — la comunidad apuesta fuerte por la marca.",
         "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
-        "🎟️ 10,0% en descuentos — equilibrio sano entre captación y margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
