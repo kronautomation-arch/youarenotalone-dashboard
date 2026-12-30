@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:13:07+01:00",
+  "updated_at": "2026-12-30T14:24:55+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -121,7 +121,7 @@
   "meta": {
     "gasto_total_ytd": 648.57,
     "purchases_total_ytd": 2,
-    "cpa": 324.28,
+    "cpa": 324.29,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
