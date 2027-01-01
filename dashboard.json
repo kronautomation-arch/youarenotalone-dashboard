@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:13:15+01:00",
+  "updated_at": "2027-01-01T15:11:26+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -71,7 +71,7 @@
       "from": "COP",
       "to": "EUR",
       "method": "daily_historical_rates",
-      "avg_rate": 1.0,
+      "avg_rate": 0.00027208,
       "source": "fawazahmed0/exchange-api"
     }
   },
