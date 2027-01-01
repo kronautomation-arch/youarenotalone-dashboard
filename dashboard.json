@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:56:59+01:00",
+  "updated_at": "2027-01-01T02:13:15+01:00",
   "currency": "EUR",
   "locale": "es-ES",
   "timezone": "Europe/Madrid",
@@ -11,15 +11,15 @@
   "config": {
     "marca": "Youarenotalone",
     "pais": "España",
-    "ticket_promedio": 36.82,
+    "ticket_promedio": 0,
     "fuente_primaria": "shopify"
   },
   "shopify": {
-    "ventas_brutas_ytd": 639.0,
-    "ventas_netas_ytd": 625.86,
-    "descuentos_ytd": 76.0,
-    "unidades_ytd": 37,
-    "ordenes_ytd": 17,
+    "ventas_brutas_ytd": 0.0,
+    "ventas_netas_ytd": 0.0,
+    "descuentos_ytd": 0.0,
+    "unidades_ytd": 0,
+    "ordenes_ytd": 0,
     "canceladas": {
       "ordenes": 0,
       "monto": 0.0
@@ -33,472 +33,55 @@
       "monto": 0.0,
       "nota": null
     },
-    "top_productos": [
-      {
-        "nombre": "Llavero Banco de la Amistad · Drop 01",
-        "unidades": 22,
-        "ventas": 264.0,
-        "vendor": "You Are Not Alone Project"
-      },
-      {
-        "nombre": "Llave del Banco de la Amistad nº 1 · Llavero +one numerado",
-        "unidades": 10,
-        "ventas": 120.0,
-        "vendor": "You Are Not Alone Project"
-      },
-      {
-        "nombre": "Sudadera Me importas",
-        "unidades": 1,
-        "ventas": 69.0,
-        "vendor": "Mi tienda"
-      },
-      {
-        "nombre": "Camiseta Tu presencia cuenta",
-        "unidades": 1,
-        "ventas": 39.0,
-        "vendor": "You are alone project"
-      },
-      {
-        "nombre": "Sudadera Sé +ONE",
-        "unidades": 1,
-        "ventas": 69.0,
-        "vendor": "Mi tienda"
-      },
-      {
-        "nombre": "Camiseta Con uno basta",
-        "unidades": 1,
-        "ventas": 39.0,
-        "vendor": "Mi tienda"
-      },
-      {
-        "nombre": "Camiseta Te vemos",
-        "unidades": 1,
-        "ventas": 39.0,
-        "vendor": "Mi tienda"
-      }
-    ],
-    "top_skus": [
-      {
-        "sku": "(sin SKU)",
-        "unidades": 32,
-        "ventas": 384.0,
-        "title": "Llave del Banco de la Amistad nº 1 · Llavero +one numerado"
-      },
-      {
-        "sku": "(sin SKU) - Beige / XS",
-        "unidades": 2,
-        "ventas": 108.0,
-        "title": "Camiseta Con uno basta"
-      },
-      {
-        "sku": "(sin SKU) - Azul marino / 4XL",
-        "unidades": 1,
-        "ventas": 69.0,
-        "title": "Sudadera Me importas"
-      },
-      {
-        "sku": "(sin SKU) - Beige / 2XL",
-        "unidades": 1,
-        "ventas": 39.0,
-        "title": "Camiseta Tu presencia cuenta"
-      },
-      {
-        "sku": "(sin SKU) - Beige / S",
-        "unidades": 1,
-        "ventas": 39.0,
-        "title": "Camiseta Te vemos"
-      }
-    ],
-    "canales": [
-      {
-        "canal": "web",
-        "ordenes": 17,
-        "ventas_brutas": 639.0
-      }
-    ],
+    "top_productos": [],
+    "top_skus": [],
+    "canales": [],
     "codigos_descuento": []
   },
   "meta": {
-    "gasto_total_ytd": 648.7,
-    "purchases_total_ytd": 2,
-    "cpa": 324.35,
+    "gasto_total_ytd": 0.0,
+    "purchases_total_ytd": 0,
+    "cpa": 0.0,
     "cuentas": [
       {
         "nombre": "Cuenta 01",
         "account_id": "act_26824778487134439",
-        "gasto": 648.7,
-        "impressions": 58407,
-        "clicks": 1756,
-        "purchases": 2,
-        "cpa": 648.7,
-        "reach": 34999,
-        "frequency": 1.668819,
-        "ctr": 3.006489,
-        "cpm": 11.11,
+        "gasto": 0.0,
+        "impressions": 0,
+        "clicks": 0,
+        "purchases": 0,
+        "cpa": 0.0,
+        "reach": 0,
+        "frequency": 0.0,
+        "ctr": 0.0,
+        "cpm": 0.0,
         "currency": "COP"
       }
     ],
     "agregado_ytd": {
-      "impressions": 58407,
-      "reach": 34999,
-      "clicks": 1756,
-      "ctr": 3.006488948242505,
-      "cpm": 11.11,
-      "frequency": 1.6688191091174034,
-      "cpc": 0.3694
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "cpm": 0.0,
+      "frequency": 0,
+      "cpc": 0.0
     },
     "currency_conversion": {
       "from": "COP",
       "to": "EUR",
       "method": "daily_historical_rates",
-      "avg_rate": 0.00025348,
+      "avg_rate": 1.0,
       "source": "fawazahmed0/exchange-api"
     }
   },
   "kpis_negocio": {
-    "roas_ytd": 0.99,
-    "ticket_promedio": 36.82,
-    "tasa_descuento": 0.1189,
-    "unidades_por_orden": 2.18
+    "roas_ytd": 0,
+    "ticket_promedio": 0,
+    "tasa_descuento": 0,
+    "unidades_por_orden": 0
   },
-  "daily": {
-    "2026-05-16": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 6.57,
-      "meta_purchases": 0,
-      "meta_clicks": 43,
-      "meta_impressions": 1826,
-      "meta_reach": 1597
-    },
-    "2026-05-17": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 28.75,
-      "meta_purchases": 0,
-      "meta_clicks": 87,
-      "meta_impressions": 5794,
-      "meta_reach": 4620
-    },
-    "2026-05-18": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 33.32,
-      "meta_purchases": 0,
-      "meta_clicks": 142,
-      "meta_impressions": 4693,
-      "meta_reach": 3071
-    },
-    "2026-05-19": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 27.33,
-      "meta_purchases": 0,
-      "meta_clicks": 38,
-      "meta_impressions": 2565,
-      "meta_reach": 1932
-    },
-    "2026-05-21": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 20.18,
-      "meta_purchases": 0,
-      "meta_clicks": 48,
-      "meta_impressions": 5138,
-      "meta_reach": 3618
-    },
-    "2026-05-25": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 8.62,
-      "meta_purchases": 0,
-      "meta_clicks": 64,
-      "meta_impressions": 1431,
-      "meta_reach": 1138
-    },
-    "2026-05-26": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 69.82,
-      "meta_purchases": 0,
-      "meta_clicks": 94,
-      "meta_impressions": 4858,
-      "meta_reach": 3356
-    },
-    "2026-05-27": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 47.92,
-      "meta_purchases": 2,
-      "meta_clicks": 53,
-      "meta_impressions": 3506,
-      "meta_reach": 2484
-    },
-    "2026-05-28": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 31.6,
-      "meta_purchases": 0,
-      "meta_clicks": 30,
-      "meta_impressions": 2283,
-      "meta_reach": 1811
-    },
-    "2026-05-31": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-06-02": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 22.54,
-      "meta_purchases": 0,
-      "meta_clicks": 24,
-      "meta_impressions": 1032,
-      "meta_reach": 676
-    },
-    "2026-06-26": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 2.21,
-      "meta_purchases": 0,
-      "meta_clicks": 80,
-      "meta_impressions": 418,
-      "meta_reach": 314
-    },
-    "2026-06-27": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 64.58,
-      "meta_purchases": 0,
-      "meta_clicks": 440,
-      "meta_impressions": 4165,
-      "meta_reach": 3133
-    },
-    "2026-06-28": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 81.94,
-      "meta_purchases": 0,
-      "meta_clicks": 75,
-      "meta_impressions": 6203,
-      "meta_reach": 3831
-    },
-    "2026-06-29": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 36.55,
-      "meta_purchases": 0,
-      "meta_clicks": 26,
-      "meta_impressions": 1485,
-      "meta_reach": 1100
-    },
-    "2026-07-21": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 12.29,
-      "meta_purchases": 0,
-      "meta_clicks": 96,
-      "meta_impressions": 2228,
-      "meta_reach": 2116
-    },
-    "2026-07-22": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 69.39,
-      "meta_purchases": 0,
-      "meta_clicks": 274,
-      "meta_impressions": 5955,
-      "meta_reach": 4767
-    },
-    "2026-07-23": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 67.65,
-      "meta_purchases": 0,
-      "meta_clicks": 142,
-      "meta_impressions": 4686,
-      "meta_reach": 3374
-    },
-    "2026-07-24": {
-      "ventas_brutas": 0.0,
-      "ventas_netas": 0.0,
-      "descuentos": 0.0,
-      "unidades": 0,
-      "ordenes": 0,
-      "meta_gasto": 2.07,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 141,
-      "meta_reach": 132
-    },
-    "2026-11-17": {
-      "ventas_brutas": 147.0,
-      "ventas_netas": 139.0,
-      "descuentos": 8.0,
-      "unidades": 3,
-      "ordenes": 1,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-12-07": {
-      "ventas_brutas": 24.0,
-      "ventas_netas": 23.99,
-      "descuentos": 4.0,
-      "unidades": 2,
-      "ordenes": 1,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-12-10": {
-      "ventas_brutas": 48.0,
-      "ventas_netas": 50.99,
-      "descuentos": 8.0,
-      "unidades": 4,
-      "ordenes": 2,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-12-11": {
-      "ventas_brutas": 48.0,
-      "ventas_netas": 47.98,
-      "descuentos": 8.0,
-      "unidades": 4,
-      "ordenes": 2,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-12-14": {
-      "ventas_brutas": 24.0,
-      "ventas_netas": 23.99,
-      "descuentos": 4.0,
-      "unidades": 2,
-      "ordenes": 1,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-12-15": {
-      "ventas_brutas": 144.0,
-      "ventas_netas": 143.94,
-      "descuentos": 24.0,
-      "unidades": 12,
-      "ordenes": 6,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-12-16": {
-      "ventas_brutas": 12.0,
-      "ventas_netas": 15.99,
-      "descuentos": 0.0,
-      "unidades": 1,
-      "ordenes": 1,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-12-17": {
-      "ventas_brutas": 72.0,
-      "ventas_netas": 71.98,
-      "descuentos": 8.0,
-      "unidades": 6,
-      "ordenes": 2,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    },
-    "2026-12-24": {
-      "ventas_brutas": 120.0,
-      "ventas_netas": 108.0,
-      "descuentos": 12.0,
-      "unidades": 3,
-      "ordenes": 1,
-      "meta_gasto": 0.0,
-      "meta_purchases": 0,
-      "meta_clicks": 0,
-      "meta_impressions": 0,
-      "meta_reach": 0
-    }
-  },
+  "daily": {},
   "seo": {
     "store_id": "youarenotalone",
     "store_name": "You Are Not Alone Project",
@@ -993,7 +576,7 @@
       "current_estimated_clicks_per_month": 84,
       "opportunity_volume_per_month": 1340,
       "assumptions": {
-        "ticket_promedio_eur": 36.815294117647056,
+        "ticket_promedio_eur": 50.0,
         "conversion_rate": 0.02,
         "ctr_table": "Google avg (pos 1=30%, pos 5=5%, pos 10=1.8%)"
       },
@@ -1005,7 +588,7 @@
           "additional_clicks_per_month": 24,
           "total_clicks_per_month": 108,
           "estimated_sales_per_month": 2,
-          "estimated_revenue_eur_per_month": 74
+          "estimated_revenue_eur_per_month": 100
         },
         {
           "name": "Realista",
@@ -1014,7 +597,7 @@
           "additional_clicks_per_month": 67,
           "total_clicks_per_month": 151,
           "estimated_sales_per_month": 3,
-          "estimated_revenue_eur_per_month": 110
+          "estimated_revenue_eur_per_month": 150
         },
         {
           "name": "Optimista",
@@ -1023,7 +606,7 @@
           "additional_clicks_per_month": 134,
           "total_clicks_per_month": 218,
           "estimated_sales_per_month": 4,
-          "estimated_revenue_eur_per_month": 147
+          "estimated_revenue_eur_per_month": 200
         }
       ]
     },
@@ -1047,9 +630,7 @@
   "logros": {
     "hoy": {
       "alcance": [],
-      "ventas": [
-        "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando."
-      ],
+      "ventas": [],
       "eficiencia": [],
       "seo": [
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
@@ -1057,7 +638,6 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "👑 La prenda más querida hoy: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
@@ -1065,9 +645,7 @@
     },
     "semana": {
       "alcance": [],
-      "ventas": [
-        "👑 La prenda más querida esta semana: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando."
-      ],
+      "ventas": [],
       "eficiencia": [],
       "seo": [
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
@@ -1075,7 +653,6 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "👑 La prenda más querida esta semana: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
@@ -1083,14 +660,7 @@
     },
     "mes": {
       "alcance": [],
-      "ventas": [
-        "🌟 34 prendas este mes — 34 historias caminando por ahí con el mensaje.",
-        "💶 487 € este mes — cada euro sostiene la causa.",
-        "🛍️ 16 pedidos este mes — 16 decisiones de unirse.",
-        "🎫 Ticket 30 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
-        "👑 La prenda más querida este mes: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
-        "🎟️ 13,8% en descuentos — equilibrio sano entre captación y margen."
-      ],
+      "ventas": [],
       "eficiencia": [],
       "seo": [
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
@@ -1098,60 +668,21 @@
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "🌟 34 prendas este mes — 34 historias caminando por ahí con el mensaje.",
-        "💶 487 € este mes — cada euro sostiene la causa.",
-        "🛍️ 16 pedidos este mes — 16 decisiones de unirse.",
-        "🎫 Ticket 30 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
-        "👑 La prenda más querida este mes: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
-        "🎟️ 13,8% en descuentos — equilibrio sano entre captación y margen.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ]
     },
     "ytd": {
-      "alcance": [
-        "💜 43.070 personas alcanzadas este año. Toda una ciudad pequeña sabiendo que hay alguien al otro lado.",
-        "👁️ 58.407 veces hemos aparecido en pantalla este año. La conversación sobre salud mental no se detiene.",
-        "🌱 Frecuencia 1,4x — seguimos abriendo puertas a personas nuevas.",
-        "🎯 CTR 3,01% — uno de cada 33 que ven el anuncio quiere saber más. Conexión auténtica.",
-        "🖱️ 1.756 clics este año — el mensaje resuena fuerte."
-      ],
-      "ventas": [
-        "🌟 37 prendas este año — 37 historias caminando por ahí con el mensaje.",
-        "💶 626 € este año — cada euro sostiene la causa.",
-        "🛍️ 17 pedidos este año — 17 decisiones de unirse.",
-        "🎫 Ticket 37 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
-        "👑 La prenda más querida este año: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
-        "🎟️ 11,9% en descuentos — equilibrio sano entre captación y margen."
-      ],
-      "eficiencia": [
-        "📉 ROAS 1,0x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
-        "⚠️ CPA 37 € cerca o sobre el ticket 37 € — captar nuevos clientes está saliendo caro. Toca revisar.",
-        "🎯 Meta atribuye 2 compras este año; Shopify confirma 17 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
-        "💸 633 € en Meta este año — sembrando audiencia."
-      ],
+      "alcance": [],
+      "ventas": [],
+      "eficiencia": [],
       "seo": [
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
       ],
       "all": [
-        "💜 43.070 personas alcanzadas este año. Toda una ciudad pequeña sabiendo que hay alguien al otro lado.",
-        "👁️ 58.407 veces hemos aparecido en pantalla este año. La conversación sobre salud mental no se detiene.",
-        "🌱 Frecuencia 1,4x — seguimos abriendo puertas a personas nuevas.",
-        "🎯 CTR 3,01% — uno de cada 33 que ven el anuncio quiere saber más. Conexión auténtica.",
-        "🖱️ 1.756 clics este año — el mensaje resuena fuerte.",
-        "🌟 37 prendas este año — 37 historias caminando por ahí con el mensaje.",
-        "💶 626 € este año — cada euro sostiene la causa.",
-        "🛍️ 17 pedidos este año — 17 decisiones de unirse.",
-        "🎫 Ticket 37 € — la gente se lleva más de una pieza, lo que hace circular el mensaje aún más.",
-        "👑 La prenda más querida este año: «Llavero Banco de la Amistad · Drop 01» con 22 unidades. Esa frase está conectando.",
-        "🎟️ 11,9% en descuentos — equilibrio sano entre captación y margen.",
-        "📉 ROAS 1,0x este año — invertimos más de lo que vuelve. Toca revisar creatividades o segmentación.",
-        "⚠️ CPA 37 € cerca o sobre el ticket 37 € — captar nuevos clientes está saliendo caro. Toca revisar.",
-        "🎯 Meta atribuye 2 compras este año; Shopify confirma 17 pedidos. Coincidencia del 12%, los anuncios traen ventas reales.",
-        "💸 633 € en Meta este año — sembrando audiencia.",
         "🔎 7 keywords en top 10 — la marca empieza a tener presencia orgánica seria.",
         "🌱 17 oportunidades de keywords detectadas con 1.340 búsquedas/mes sin atender. Cada una es un blog que conectaría con alguien que está buscando ayuda.",
         "🌐 ~84 visitas orgánicas/mes estimadas. Tráfico que no cuesta y ya está sembrado."
